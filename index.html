@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Small Letter ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="rain-overlay" id="rainOverlay" aria-hidden="true"></div>
+
+<div class="bouquet-transition" id="bouquetTransition" aria-hidden="true">
+    <div class="bouquet-burst" id="bouquetBurst">
+        <div class="bouquet-center">💐</div>
+    </div>
+</div>
+
+<!-- WELCOME POPUP -->
+<section class="screen welcome-screen active" id="welcomeScreen">
+    <div class="mail-intro">
+        <div class="mail-stars" aria-hidden="true">✦ &nbsp;✦ &nbsp;✦</div>
+        <p class="mail-kicker">A SPECIAL DELIVERY</p>
+        <h1>You got a mail</h1>
+
+        <div class="mail-envelope" role="button" tabindex="0" aria-label="Open the envelope">
+            <div class="mail-paper"></div>
+            <div class="mail-front"></div>
+            <div class="mail-flap"></div>
+            <div class="mail-seal">♡</div>
+        </div>
+
+        <p class="mail-hint">Tap the envelope to open</p>
+        <p class="mail-message">A little letter, made with a little thought ♡</p>
+
+        <button id="continueBtn">Open the letter <span aria-hidden="true">→</span></button>
+    </div>
+</section>
+
+<!-- ACTUAL LETTER -->
+<section class="screen letter-screen" id="letterScreen">
+
+    <video class="letter-background-video" id="letterBackgroundVideo" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+        <source src="letter-background.mp4" type="video/mp4">
+        <source src="letter-background.webm" type="video/webm">
+    </video>
+    <div class="letter-video-shade" aria-hidden="true"></div>
+
+    <div class="paper-scene">
+
+        <div class="back-paper">
+            <div class="paper-heart">♥</div>
+        </div>
+
+        <article class="final-letter writing-pending">
+
+            <h2 class="write-target">Dear Jyoti,</h2>
+
+            <div class="letter-content">
+                <p class="write-target">Some things are better written than spoken.</p>
+
+                <p class="write-target">This isn't a handwritten letter, but you can call it a typed letter haha. But it has the same letter-like vibe, and when the vibe is there, does it really matter whether it's handwritten or typed? 😅</p>
+
+                <p class="write-target">Social media par har jagah Letter Writing Day ki reels aa rahi thi, toh socha main bhi kuch kar hi leta hoon.</p>
+
+                <p class="write-target">I'm glad our paths crossed, and I'm grateful for the little conversations, memories and moments we've shared.</p>
+
+                <p class="write-target">Some people become a beautiful part of our memories without even trying. For me, you're one of them.</p>
+
+                <p class="write-target">Zyada kuch nahi likh raha, kyunki hum dono ke exams bhi hain, so keeping it simple.</p>
+
+                <p class="write-target">And I hope things that have been a little complicated lately get better and easier with time.</p>
+
+                <p class="write-target">I just want to say, keep smiling, keep shining, and never stop being yourself.</p>
+            </div>
+
+            <div class="signature write-target">
+                Take care,<br>
+                Bhawesh ♡
+            </div>
+
+            <div class="corner-heart">♡</div>
+            <div class="writing-pen" id="writingPen" aria-hidden="true"></div>
+
+        </article>
+
+        <div class="tulips">💐</div>
+
+    </div>
+
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
